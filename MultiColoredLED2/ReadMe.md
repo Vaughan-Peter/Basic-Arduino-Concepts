@@ -22,7 +22,7 @@ These projects are great for beginners looking to understand the basics of micro
 Watch the demo video on YouTube:  
 ▶️ [https://www.youtube.com/shorts/1LlBJGCEUrE](https://www.youtube.com/shorts/1LlBJGCEUrE)
 
-GitHub folder:  
+The Other GitHub folder:  
 🔗 [MultiColoredLED](https://github.com/Vaughan-Peter/ArduinoLearning/tree/main/MultiColoredLED)
 
 ---
