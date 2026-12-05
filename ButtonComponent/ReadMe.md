@@ -54,5 +54,6 @@ This project uses an Arduino to control six LEDs connected to pins D8–D13. A 3
 - 🔗 [Watch Short 3](https://www.youtube.com/shorts/6Pcoy_tuTTU)
 - 🔗 [Watch Short 4](https://www.youtube.com/shorts/QT-7MoyOdkc)
 - 🔗 [Watch Short 5](https://www.youtube.com/shorts/Coi1O_a3PDU)
+- 🔗 [Watch Short 6](https://youtube.com/shorts/oLovG6k1FXA)
 
 ---
