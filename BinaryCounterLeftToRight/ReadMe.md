@@ -64,14 +64,15 @@ For each LED:
 
 ## 📽️ Video Demonstration
 
-Watch various projects on **Learning Arduino Concepts**:  
-📺 [https://www.youtube.com/@Learning-Arduino-Concepts](https://www.youtube.com/@Learning-Arduino-Concepts)
+Watch various projects on **Learning Arduino Concepts**:
 
-▶️ Watch this specific project in action:  
-🎬 [https://www.youtube.com/shorts/l81iKlkvmDI](https://www.youtube.com/shorts/l81iKlkvmDI)
+📺 [Learning Arduino Concepts – YouTube Channel](https://www.youtube.com/@Learning-Arduino-Concepts)
 
-▶️ Watch this specific project in action: 
-🎬 [https://youtube.com/shorts/d9HEY4Bg56w](https://youtube.com/shorts/d9HEY4Bg56w)
+▶️ **Watch this specific project in action:**
+🎬 [Watch Project 1](https://www.youtube.com/shorts/l81iKlkvmDI)
+
+▶️ **Watch this specific project in action:**
+🎬 [Watch Project 2](https://youtube.com/shorts/d9HEY4Bg56w)
 
 ---
 
