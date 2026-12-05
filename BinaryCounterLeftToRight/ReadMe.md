@@ -70,6 +70,8 @@ Watch various projects on **Learning Arduino Concepts**:
 ▶️ Watch this specific project in action:  
 🎬 [https://www.youtube.com/shorts/l81iKlkvmDI](https://www.youtube.com/shorts/l81iKlkvmDI)
 
+▶️ Watch this specific project in action: 
+🎬 [https://youtube.com/shorts/d9HEY4Bg56w](https://youtube.com/shorts/d9HEY4Bg56w)
 
 ---
 
