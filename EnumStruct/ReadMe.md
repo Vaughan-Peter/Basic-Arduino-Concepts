@@ -17,9 +17,15 @@ The Arduino is powered by a **portable USB battery bank**, making it completely 
 
 ---
 
-## 🔹 Demo Video With Description
-🎥 Watch the project in action on YouTube:  
+## 🔹 Demo Videos With Description
+
+🎥 Watch the project in action on YouTube:
+
+**Demo #1**
 [![YouTube Video](https://img.shields.io/badge/YouTube-Watch%20Now-red?logo=youtube)](https://www.youtube.com/shorts/zWFMQT1wUyw)
+
+**Demo #2**
+[![YouTube Video](https://img.shields.io/badge/YouTube-Watch%20Now-red?logo=youtube)](https://youtube.com/shorts/qMpHN7rBjwI)
 
 ---
 
