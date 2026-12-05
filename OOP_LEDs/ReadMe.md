@@ -30,8 +30,13 @@ OOP_LEDs/
 - The `loop()` function demonstrates polymorphism by treating both `LED` and `BlinkingLED` objects with the same interface.  
 
 ## 🔗 Resources
-- 📌 Main Arduino Learning Repo: [ArduinoLearning](https://github.com/Vaughan-Peter/ArduinoLearning)  
-- 🎥 Project Demo on YouTube: [Watch Here](https://www.youtube.com/shorts/f9xNlrKnfrw)  
+
+- 📌 Main Arduino Learning Repo: [ArduinoLearning](https://github.com/Vaughan-Peter/ArduinoLearning)
+- 📌 Arduino Component Projects: [Arduino-Component-Projects](https://github.com/Vaughan-Peter/Arduino-Component-Projects)
+
+- 🎥 Project Demo #1: [Watch Here](https://www.youtube.com/shorts/f9xNlrKnfrw)
+- 🎥 Project Demo #2: [Watch Here](https://youtube.com/shorts/Zs3nQIW_1qE)
+
 - 📺 Main YouTube Channel: [Learning Arduino Concepts](https://www.youtube.com/@Learning-Arduino-Concepts/shorts)  
 
 ## 📢 Contribute
